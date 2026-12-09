@@ -8,7 +8,7 @@
   },
   "awam": {
     "file": "videos/research/awam-home-mosaic-v5.mp4",
-    "source_page": "https://knightdby.github.io/demo-awam/",
+    "source_page": "https://ruiqi-song.github.io/AWAM/",
     "layout": "Current homepage: upper row TA3 / TA2 / TA1 at 30% / 40% / 30%; top 60%, five equal-width tasks below at 40%; 20-second silent loop",
     "input_files": [
       "demo-awam/assets/videos/real-piper/hero/TA3.mp4",

@@ -73,3 +73,7 @@
 
 /* Match the current AWAM homepage wordmark; retain the lab blue. */
 .project-card--awam .project-preview-brand { font-weight: 700; letter-spacing: -.055em; line-height: 1; }
+
+/* Match AWAM resource placement and button sizing. */
+.project-card--opennwm .project-preview-resources { bottom: 8%; gap: 5px; }
+.project-card--opennwm .project-preview-resources a { min-width: 15%; padding: 5px 10px; }
